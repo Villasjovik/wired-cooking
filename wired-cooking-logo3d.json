@@ -1,0 +1,9 @@
+{
+  "svgPath": "wired-cooking.svg",
+  "svgFilename": "wired-cooking.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://wiredcooking.com/themes/custom/wiredcooking/logo_typo.svg"
+}
